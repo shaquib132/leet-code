@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/mohdshaquibansari/leet-code/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/shaquib132/leet-code/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mohdshaquibansari/leet-code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/shaquib132/leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/shaquib132/leet-code/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/mohdshaquibansari/leet-code/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/mohdshaquibansari/leet-code/tree/master/1140-stone-game-ii) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/shaquib132/leet-code/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/shaquib132/leet-code/tree/master/0389-find-the-difference) |
 | [0476-number-complement](https://github.com/shaquib132/leet-code/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/shaquib132/leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/shaquib132/leet-code/tree/master/0832-flipping-an-image) |
 | [0861-score-after-flipping-matrix](https://github.com/shaquib132/leet-code/tree/master/0861-score-after-flipping-matrix) |
 | [3133-minimum-array-end](https://github.com/shaquib132/leet-code/tree/master/3133-minimum-array-end) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0399-evaluate-division](https://github.com/shaquib132/leet-code/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/mohdshaquibansari/leet-code/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/shaquib132/leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/mohdshaquibansari/leet-code/tree/master/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/shaquib132/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/shaquib132/leet-code/tree/master/1267-count-servers-that-communicate) |
@@ -629,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0399-evaluate-division](https://github.com/shaquib132/leet-code/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/mohdshaquibansari/leet-code/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/shaquib132/leet-code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shaquib132/leet-code/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/shaquib132/leet-code/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/mohdshaquibansari/leet-code/tree/master/3310-remove-methods-from-project) |
