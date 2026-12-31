@@ -715,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/shaquib132/leet-code/tree/master/0399-evaluate-division) |
+| [1791-find-center-of-star-graph](https://github.com/shaquib132/leet-code/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/mohdshaquibansari/leet-code/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
 |  |
